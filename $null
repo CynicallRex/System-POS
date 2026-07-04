@@ -1,0 +1,7 @@
+Get-ChildItem : No se encuentra la ruta de acceso 'C:\xampp\htdocs\cabanas-cafeteria\resources\views\vendor\' porque no existe.
+En l¡nea: 1 Car cter: 1
++ Get-ChildItem resources/views/vendor/filament -Recurse -Filter '*.bla ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\xampp\htdocs...s\views\vendor\:String) [Get-ChildItem], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
